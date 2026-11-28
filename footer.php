@@ -2,7 +2,13 @@
   <div class="container">
     <div class="footer-content">
       
-      <div class="footer-top">
+      <div class="footer-main">
+        <div class="footer-middle">
+          <a href="<?php echo home_url(); ?>" class="footer-logo">
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/images/taleswapcolor.svg" alt="TaleSwap">
+          </a>
+        </div>
+
         <nav class="footer-nav">
           <ul class="footer-menu-list">
             <li><a href="<?php echo home_url('/explore'); ?>">Explore</a></li>
@@ -12,12 +18,6 @@
             <li><a href="<?php echo home_url('/login'); ?>">Login</a></li>
           </ul>
         </nav>
-      </div>
-
-      <div class="footer-middle">
-        <a href="<?php echo home_url(); ?>" class="footer-logo">
-          <img src="<?php echo get_template_directory_uri(); ?>/assets/images/taleswapcolor.svg" alt="TaleSwap">
-        </a>
       </div>
 
       <hr class="footer-divider">
@@ -37,3 +37,8 @@
     </div>
   </div>
 </footer>
+
+<?php wp_footer(); ?>
+
+</body>
+</html>

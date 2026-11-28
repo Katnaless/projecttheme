@@ -1709,6 +1709,442 @@
                     "acfe_flexible_settings": false,
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
+                },
+                "layout_popular_this_month": {
+                    "key": "layout_popular_this_month",
+                    "name": "popular_this_month",
+                    "label": "Popular this month",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_ptm_title",
+                            "label": "Titel",
+                            "name": "title",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Popular this month",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_ptm_cta",
+                            "label": "CTA",
+                            "name": "cta",
+                            "aria-label": "",
+                            "type": "link",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": false,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array"
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Inhalt"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_login_screen": {
+                    "key": "layout_login_screen",
+                    "name": "login_screen",
+                    "label": "Login screen",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_login_title",
+                            "label": "Titel",
+                            "name": "title",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Login here",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_login_subtitle",
+                            "label": "Untertitel",
+                            "name": "subtitle",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Welcome back! you’ve been missed",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_login_button_text",
+                            "label": "Buttontext",
+                            "name": "button_text",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Sign in",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_login_lost_password_link",
+                            "label": "Link „Passwort vergessen“",
+                            "name": "lost_password_link",
+                            "type": "link",
+                            "required": 0,
+                            "return_format": "array"
+                        },
+                        {
+                            "key": "field_login_register_link",
+                            "label": "Link „Account erstellen“",
+                            "name": "register_link",
+                            "type": "link",
+                            "required": 0,
+                            "return_format": "array"
+                        },
+                        {
+                            "key": "field_login_social_text",
+                            "label": "Social-Login Text",
+                            "name": "social_text",
+                            "type": "text",
+                            "instructions": "Optionaler Text unter dem Registrierungslink.",
+                            "required": 0,
+                            "default_value": "Or continue with",
+                            "maxlength": "",
+                            "placeholder": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Inhalt"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_swap_and_discover": {
+                    "key": "layout_swap_and_discover",
+                    "name": "swap_and_discover",
+                    "label": "Swap and discover books",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_sad_title",
+                            "label": "Titel",
+                            "name": "title",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Swap and discover books",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_sad_intro",
+                            "label": "Untertitel",
+                            "name": "intro",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Choose a book you’d like to read and connect with readers",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_sad_stats",
+                            "label": "Statistiken",
+                            "name": "stats",
+                            "type": "repeater",
+                            "required": 0,
+                            "layout": "row",
+                            "min": 0,
+                            "max": 3,
+                            "rows_per_page": 20,
+                            "button_label": "Statistik hinzufügen",
+                            "collapsed": "",
+                            "sub_fields": [
+                                {
+                                    "key": "field_sad_stat_number",
+                                    "label": "Zahl",
+                                    "name": "number",
+                                    "type": "text",
+                                    "required": 0,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "parent_repeater": "field_sad_stats"
+                                },
+                                {
+                                    "key": "field_sad_stat_label",
+                                    "label": "Beschriftung",
+                                    "name": "label",
+                                    "type": "text",
+                                    "required": 0,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "parent_repeater": "field_sad_stats"
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_sad_search_placeholder",
+                            "label": "Suchfeldname",
+                            "name": "search_placeholder",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Listings",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_sad_genres_label",
+                            "label": "Genres-Beschriftung",
+                            "name": "genres_label",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Genres",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_sad_length_label",
+                            "label": "Längen-Beschriftung",
+                            "name": "length_label",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Length",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_sad_language_label",
+                            "label": "Sprachen-Beschriftung",
+                            "name": "language_label",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Language",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_sad_duration_label",
+                            "label": "Tauschdauer-Beschriftung",
+                            "name": "duration_label",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Swap duration",
+                            "maxlength": "",
+                            "placeholder": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Inhalt"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_title": {
+                    "key": "layout_title",
+                    "name": "title",
+                    "label": "Title",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_title_heading",
+                            "label": "Titel",
+                            "name": "title",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "TaleSwap",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_title_subtitle",
+                            "label": "Untertitel",
+                            "name": "subtitle",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Where pages meet and stories intertwine.",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_title_background",
+                            "label": "Hintergrundbild",
+                            "name": "background_image",
+                            "type": "image",
+                            "required": 0,
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "min_width": 0,
+                            "min_height": 0,
+                            "min_size": 0,
+                            "max_width": 0,
+                            "max_height": 0,
+                            "max_size": 0,
+                            "mime_types": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Bild"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_button": {
+                    "key": "layout_button",
+                    "name": "button",
+                    "label": "Button",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_button_link",
+                            "label": "Button",
+                            "name": "link",
+                            "aria-label": "",
+                            "type": "link",
+                            "instructions": "Text, URL und Ziel des Buttons festlegen.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "70",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array"
+                        },
+                        {
+                            "key": "field_button_alignment",
+                            "label": "Ausrichtung",
+                            "name": "alignment",
+                            "aria-label": "",
+                            "type": "select",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "30",
+                                "class": "",
+                                "id": ""
+                            },
+                            "choices": {
+                                "left": "Links",
+                                "center": "Zentriert",
+                                "right": "Rechts"
+                            },
+                            "default_value": "center",
+                            "return_format": "value",
+                            "multiple": 0,
+                            "allow_null": 0,
+                            "ui": 0,
+                            "ajax": 0,
+                            "placeholder": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_search_bar": {
+                    "key": "layout_search_bar",
+                    "name": "search_bar",
+                    "label": "Search Bar",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_search_bar_placeholder",
+                            "label": "Placeholder",
+                            "name": "placeholder",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Search all books",
+                            "maxlength": "",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_search_bar_action_page",
+                            "label": "Keresési oldal",
+                            "name": "action_page",
+                            "aria-label": "",
+                            "type": "link",
+                            "instructions": "Opcionális céloldal; alapértelmezetten az /explore oldal.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "50",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array"
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
                 }
             },
             "min": "",
@@ -1750,5 +2186,5 @@
             "json"
         ]
     },
-    "modified": 1794934147
+    "modified": 1795907773
 }

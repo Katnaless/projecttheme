@@ -83,6 +83,24 @@ while (have_rows('page_modules')) : the_row();
 
     case 'how_it_works':
       get_template_part('template-parts/flex/layout', 'how-it-works'); break;
+
+    case 'popular_this_month':
+      get_template_part('template-parts/flex/layout', 'popular-this-month'); break;
+
+    case 'login_screen':
+      get_template_part('template-parts/flex/layout', 'login-screen'); break;
+
+    case 'swap_and_discover':
+      get_template_part('template-parts/flex/layout', 'swap-and-discover'); break;
+
+    case 'title':
+      get_template_part('template-parts/flex/layout', 'title'); break;
+
+    case 'button':
+      get_template_part('template-parts/flex/layout', 'button'); break;
+
+    case 'search_bar':
+      get_template_part('template-parts/flex/layout', 'search-bar'); break;
   }
 
   if (function_exists('section_close')) {
