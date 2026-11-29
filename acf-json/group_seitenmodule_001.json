@@ -2145,6 +2145,74 @@
                     "acfe_flexible_settings": false,
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
+                },
+                "layout_register_screen": {
+                    "key": "layout_register_screen",
+                    "name": "register_screen",
+                    "label": "Register Screen",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_register_screen_title",
+                            "label": "Titel",
+                            "name": "title",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Create Account",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_register_screen_subtitle",
+                            "label": "Untertitel",
+                            "name": "subtitle",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Create an account so you can explore all swappable books",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_register_screen_button_text",
+                            "label": "Buttontext",
+                            "name": "button_text",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Sign up",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_register_screen_login_link",
+                            "label": "Login-Link",
+                            "name": "login_link",
+                            "type": "link",
+                            "required": 0,
+                            "return_format": "array"
+                        },
+                        {
+                            "key": "field_register_screen_social_text",
+                            "label": "Social-Login Text",
+                            "name": "social_text",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Or continue with",
+                            "maxlength": "",
+                            "placeholder": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Inhalt"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
                 }
             },
             "min": "",
@@ -2186,5 +2254,5 @@
             "json"
         ]
     },
-    "modified": 1795907773
+    "modified": 1795987974
 }

@@ -475,6 +475,68 @@
   }
 }
 
+/* REGISTER SCREEN: a login stílusait használja */
+.register_screen {
+  min-height: 580px;
+  background: transparent;
+  overflow: hidden;
+}
+
+/* REGISTER: "Create Account" cím */
+.login-screen-card:has(form[name="registerform"]) .login-screen-header h2 {
+  margin: 0 0 8px;
+  width: max-content;      /* a szöveg saját szélességét kapja */
+  max-width: 90vw;         /* keskeny kijelzőn se lógjon ki */
+  white-space: nowrap;
+  color: #6B304D !important;
+  text-align: center;
+  font-family: "Uncial Antiqua", serif !important;
+  font-size: 40px !important;
+  font-style: normal;
+  font-weight: 400 !important;
+  line-height: normal;
+}
+
+/* REGISTER: "Create an account..." alcím */
+.login-screen-card:has(form[name="registerform"]) .login-screen-header p {
+  width: 326px;
+  max-width: 100%;
+  margin: 0 auto 42px;
+  color: #323300;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+@media (max-width: 575.98px) {
+  .login-screen-card:has(form[name="registerform"]) .login-screen-header h2 {
+    font-size: 32px !important;
+  }
+}
+
+.register_screen .login-screen-input {
+  display: flex;
+  width: 357px;
+  max-width: 100%;
+  padding: 20px 35px 20px 20px;
+  border: 2px solid transparent;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.50);
+  color: #323300;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  box-shadow: none;
+  box-sizing: border-box;
+}
+
+.register_screen .login-screen-input:focus {
+  border-color: #323300;
+  outline: none;
+}
+
 /* SWAP AND DISCOVER BOOKS */
 .swap_and_discover {
   background: #fffdf7;
