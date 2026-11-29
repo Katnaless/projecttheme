@@ -798,6 +798,160 @@
     font-size: 1.15rem;
   }
 }
+/* ABOUT US */
+.about_us {
+  padding: 0 !important;
+  background: #323300;
+}
+
+.about_us > .container-lg {
+  width: 100%;
+  max-width: none;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.about-us-section {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: 943px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: radial-gradient(50% 50% at 50% 50%, #50243A 0%, #323300 100%);
+}
+
+.about-us-background {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+}
+
+.about-us-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.26;
+}
+
+.about-us-content {
+  position: relative;
+  z-index: 1;
+  width: min(760px, calc(100% - 40px));
+  padding: 92px 20px;
+  color: #fff;
+  text-align: center;
+}
+
+/* "TaleSwap" */
+.about_us .about-us-title {
+  margin: 0 0 14px;
+  background: none;
+  color: #C889C7 !important;
+  -webkit-text-fill-color: #C889C7;
+  text-align: center;
+  font-family: "Uncial Antiqua", serif !important;
+  font-size: 64px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+/* "Swap" (span a címben) */
+.about_us .about-us-title span {
+  color: #863C60 !important;
+  -webkit-text-fill-color: #863C60;
+}
+
+/* "Where pages meet..." */
+.about_us .about-us-subtitle {
+  width: 732px;
+  max-width: 100%;
+  margin: 0 auto 42px;
+  color: #E9D0E9;
+  text-align: center;
+  font-family: "Uncial Antiqua", serif !important;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: -0.352px;
+}
+
+/* Szövegblokk */
+.about-us-intro,
+.about-us-mission {
+  width: 733px;
+  max-width: 100%;
+  margin: 0 auto 18px;
+  color: #FFF;
+  text-align: center;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.about-us-intro > :last-child,
+.about-us-mission > :last-child {
+  margin-bottom: 0;
+}
+
+.about-us-year {
+  margin: 18px 0 0;
+  color: #E9D0E9;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+}
+
+.about-us-illustration {
+  position: absolute;
+  z-index: 0;
+  bottom: -3%;
+  width: min(34vw, 500px);
+  pointer-events: none;
+}
+
+.about-us-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  opacity: 0.82;
+}
+
+.about-us-illustration-left {
+  left: -2%;
+}
+
+.about-us-illustration-right {
+  right: -2%;
+}
+
+@media (max-width: 767.98px) {
+  .about-us-section {
+    min-height: 700px;
+  }
+
+  .about-us-content {
+    padding: 72px 10px 150px;
+  }
+
+  .about_us .about-us-title {
+    font-size: 44px;
+  }
+
+  .about_us .about-us-subtitle {
+    margin-bottom: 30px;
+    font-size: 22px;
+  }
+
+  .about-us-illustration {
+    width: 45vw;
+    bottom: -1%;
+  }
+}
 
 .book-cover-wrapper {
   width: 100%;

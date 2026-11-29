@@ -104,6 +104,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'register_screen':
       get_template_part('template-parts/flex/layout', 'register-screen'); break;
+
+    case 'about_us':
+      get_template_part('template-parts/flex/layout', 'about-us'); break;
   }
 
   if (function_exists('section_close')) {

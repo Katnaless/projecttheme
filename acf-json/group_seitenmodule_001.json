@@ -2213,6 +2213,131 @@
                     "acfe_flexible_settings": false,
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
+                },
+                "layout_about_us": {
+                    "key": "layout_about_us",
+                    "name": "about_us",
+                    "label": "About us",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_about_us_title",
+                            "label": "Titel",
+                            "name": "title",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "TaleSwap",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_about_us_subtitle",
+                            "label": "Untertitel",
+                            "name": "subtitle",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Where pages meet and stories intertwine.",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_about_us_intro",
+                            "label": "Einleitung",
+                            "name": "intro",
+                            "type": "wysiwyg",
+                            "required": 0,
+                            "tabs": "all",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "default_value": "TaleSwap is a book swapping community based in Graz.",
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_about_us_mission",
+                            "label": "Mission",
+                            "name": "mission",
+                            "type": "wysiwyg",
+                            "required": 0,
+                            "tabs": "all",
+                            "toolbar": "basic",
+                            "media_upload": 0,
+                            "default_value": "Our core mission is to reduce book overconsumption and high costs while connecting readers locally and encouraging multilingual literature sharing.",
+                            "delay": 0
+                        },
+                        {
+                            "key": "field_about_us_year",
+                            "label": "Jahr",
+                            "name": "year",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "2026",
+                            "maxlength": "4",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_about_us_background",
+                            "label": "Hintergrundbild (optional)",
+                            "name": "background_image",
+                            "type": "image",
+                            "required": 0,
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "min_width": 0,
+                            "min_height": 0,
+                            "min_size": 0,
+                            "max_width": 0,
+                            "max_height": 0,
+                            "max_size": 0,
+                            "mime_types": ""
+                        },
+                        {
+                            "key": "field_about_us_left_illustration",
+                            "label": "Linke Buchillustration (optional)",
+                            "name": "left_illustration",
+                            "type": "image",
+                            "required": 0,
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "min_width": 0,
+                            "min_height": 0,
+                            "min_size": 0,
+                            "max_width": 0,
+                            "max_height": 0,
+                            "max_size": 0,
+                            "mime_types": ""
+                        },
+                        {
+                            "key": "field_about_us_right_illustration",
+                            "label": "Rechte Buchillustration (optional)",
+                            "name": "right_illustration",
+                            "type": "image",
+                            "required": 0,
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "min_width": 0,
+                            "min_height": 0,
+                            "min_size": 0,
+                            "max_width": 0,
+                            "max_height": 0,
+                            "max_size": 0,
+                            "mime_types": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Inhalt"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
                 }
             },
             "min": "",
@@ -2254,5 +2379,5 @@
             "json"
         ]
     },
-    "modified": 1795987974
+    "modified": 1795990639
 }
