@@ -107,6 +107,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'about_us':
       get_template_part('template-parts/flex/layout', 'about-us'); break;
+
+    case 'community':
+      get_template_part('template-parts/flex/layout', 'community'); break;
   }
 
   if (function_exists('section_close')) {

@@ -937,6 +937,112 @@
   .about-us-content {
     padding: 72px 10px 150px;
   }
+}
+
+/* COMMUNITY */
+.community {
+  padding: 0 !important;
+  background: #323300;
+}
+
+.community > .container-lg {
+  width: 100%;
+  max-width: none;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.community-about-layout {
+  min-height: 820px;
+ background: radial-gradient(50% 50% at 50% 50%, #323300 0%, #361826 100%);
+}
+
+.community-about-content {
+  width: min(660px, calc(100% - 40px));
+  padding: 80px 20px;
+}
+
+.community .about-us-title {
+  margin-bottom: 12px;
+  background: none;
+  color: #c889c7 !important;
+  -webkit-text-fill-color: #c889c7;
+  font-family: var(--theme-font-heading);
+  font-size: clamp(3rem, 5vw, 4rem);
+  line-height: 1.15;
+}
+
+.community .about-us-title span {
+  color: #863c60 !important;
+  -webkit-text-fill-color: #863c60;
+}
+
+.community-about-heading {
+  margin: 0 0 42px;
+  color: #e9d0e9;
+  font-family: var(--theme-font-heading);
+  font-size: clamp(1.7rem, 3vw, 2rem);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.community-about-announcement,
+.community-about-prompt {
+  margin: 0 0 16px;
+  color: #fff;
+  font-family: var(--theme-font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.community-about-socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin-top: 36px;
+}
+
+.community-about-socials a,
+.community-about-socials span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  min-height: 24px;
+  max-width: 24px;
+  max-height: 24px;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.community-about-socials a:hover {
+  opacity: 0.75;
+  transform: translateY(-2px);
+}
+
+.community-about-socials img {
+  display: block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+@media (max-width: 767.98px) {
+  .community-about-layout {
+    min-height: 680px;
+  }
+
+  .community-about-content {
+    padding: 64px 10px 150px;
+  }
+
+  .community-about-heading {
+    margin-bottom: 32px;
+  }
+
+  .community-about-socials {
+    margin-top: 28px;
+  }
 
   .about_us .about-us-title {
     font-size: 44px;
