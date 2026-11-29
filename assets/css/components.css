@@ -35,8 +35,20 @@
 
 /* Standalone Search Bar */
 .search_bar {
-  background: #ffffff;
+  background: #ffffff00;
   padding-block: 20px !important;
+}
+
+.screen-reader-text {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .standalone-search {
@@ -53,7 +65,7 @@
   height: 52px;
   border: 0;
   border-radius: 999px;
-  background: #cba8bd;
+  background: #E9D0E9;
   color: #604d59;
   font-family: var(--theme-font-body);
   font-size: 0.78rem;
@@ -156,32 +168,35 @@
 }
 
 /* POPULAR THIS MONTH */
-.popular-books-section {
-  width: 100%;
-  padding: 20px 60px 44px 60px;
-  box-sizing: border-box;
-  font-family: var(--theme-font-body);
+@import url("https://fonts.googleapis.com/css2?family=Uncial+Antiqua&family=Inter:wght@400;600;700&display=swap");
+
+.popular_this_month {
+  background: transparent;
+  padding-block: 20px 44px !important;
 }
 
-.popular-container {
+.popular_this_month .container-lg {
   max-width: 1321px;
-  margin: 0 auto;
+}
+
+.popular-this-month-content {
+  width: 100%;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: stretch;
 }
 
-.popular-books-section .popular-title,
-.popular-books-section .section-title {
-  display: block;
-  width: 100%;
-  text-align: left;
-  font-family: var(--theme-font-heading);
-  color: var(--theme-color-accent);
-  font-size: 2.2rem;
-  font-weight: 400;
+/* Szekciócím */
+.popular_this_month h2.popular-title {
+  align-self: stretch;
   margin: 0 0 24px 0;
-  line-height: 1.2;
+  color: #323300 !important;
+  text-align: left;
+  font-family: "Uncial Antiqua", serif !important;
+  font-size: 40px !important;
+  font-style: normal;
+  font-weight: 400 !important;
+  line-height: normal;
 }
 
 .books-grid {
@@ -191,12 +206,59 @@
   gap: 20px;
 }
 
-.popular_this_month {
-  background: #fff;
+/* Cím + szerző blokk */
+.popular_this_month .book-card > div:not(.book-cover-wrapper) {
+  display: flex;
+  height: 56px;
+  flex-direction: column;
+  justify-content: center;
+  align-self: stretch;
 }
 
-.popular-this-month-content {
-  width: 100%;
+/* Könyvcím */
+.popular_this_month .book-title {
+  margin: 0;
+  color: #1E1E1E !important;
+  text-align: center;
+  font-family: "Inter", sans-serif !important;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600 !important;
+  line-height: normal;
+}
+
+/* Szerző */
+.popular_this_month .book-author {
+  margin: 0;
+  color: #1E1E1E !important;
+  text-align: center;
+  font-family: "Inter", sans-serif !important;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400 !important;
+  line-height: normal;
+  opacity: 1;
+}
+
+@media (max-width: 1024px) {
+  .books-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .popular_this_month h2.popular-title {
+    font-size: 32px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .books-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .popular_this_month h2.popular-title {
+    font-size: 28px !important;
+  }
 }
 
 /* LOGIN SCREEN */
@@ -523,11 +585,25 @@
   }
 }
 
-/* TITLE */
+/* TITLE (borítókép) */
 .title {
+  position: relative;
   min-height: 586px;
   padding: 0 !important;
-  background: #8f897d;
+  background: transparent;
+}
+
+/* a téma Bootstrap konténerei ne korlátozzák a szélességet */
+.title > .container,
+.title > .container-lg,
+.title > .container-fluid,
+.title .container,
+.title .container-lg,
+.title .container-fluid {
+  max-width: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 
 .title-component {
@@ -536,11 +612,20 @@
   min-height: 586px;
   display: grid;
   place-items: center;
-  background-color: #8f897d;
+  background-color: #8f897d; /* csak tartalék, ha a kép nem töltődik be */
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
   overflow: hidden;
+}
+
+/* ha a kép <img>-ként van beillesztve */
+.title img {
+  display: block;
+  width: 100% !important;
+  max-width: none !important;
+  height: 586px;
+  object-fit: cover;
 }
 
 .title-component-overlay {
@@ -571,6 +656,7 @@
   margin: 0;
   font-family: var(--theme-font-heading);
   font-size: clamp(1.15rem, 2.2vw, 2rem);
+  color: #E9D0E9;
   font-weight: 400;
   line-height: 1.35;
   text-shadow: 0 2px 8px rgb(0 0 0 / 18%);
@@ -582,6 +668,10 @@
     min-height: 420px;
   }
 
+  .title img {
+    height: 420px;
+  }
+
   .title-component-content h1 {
     font-size: 3.4rem;
   }
@@ -589,36 +679,6 @@
   .title-component-content p {
     font-size: 1.15rem;
   }
-}
-
-@media (max-width: 575.98px) {
-  .login_screen,
-  .login-screen-card {
-    min-height: 520px;
-  }
-
-  .login-screen-header p {
-    margin-bottom: 28px;
-  }
-
-  .login-screen-decoration {
-    width: 180px;
-    height: 220px;
-  }
-
-  .login-screen-decoration span,
-  .login-screen-decoration::before,
-  .login-screen-decoration::after {
-    width: 120px;
-    height: 150px;
-  }
-}
-
-.book-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
 }
 
 .book-cover-wrapper {
@@ -640,61 +700,6 @@
   height: 100%;
   object-fit: cover;
   display: block;
-}
-
-.book-card .book-title {
-  font-family: var(--theme-font-body) !important;
-  color: #1E1E1E !important;
-  font-size: 0.95rem;
-  font-weight: 600 !important; /* SemiBold */
-  margin: 0 0 2px 0;
-  line-height: 1.3;
-}
-
-.book-card .book-author {
-  font-family: var(--theme-font-body) !important;
-  color: #1E1E1E !important;
-  font-size: 0.85rem;
-  font-weight: 400 !important; /* Regular */
-  margin: 0;
-  opacity: 1;
-}
-
-.book-author {
-  font-family: var(--theme-font-body);
-  color: #1E1E1E;
-  font-size: 0.85rem;
-  font-weight: 400;
-  margin: 0;
-  opacity: 0.85;
-}
-
-.popular-cta,
-.section-cta {
-  width: 100%;
-  margin-top: 44px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-@media (max-width: 1024px) {
-  .popular-books-section {
-    padding: 20px 32px 44px 32px;
-  }
-  .books-grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
-
-@media (max-width: 600px) {
-  .popular-books-section {
-    padding: 20px 16px 36px 16px;
-  }
-  .books-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 14px;
-  }
 }
 
 /* JOIN THE COMMUNITY KOMPONENT */
@@ -790,26 +795,29 @@
 /* HOW IT WORKS */
 .how_it_works {
   padding-block: 64px !important;
-  background:
-    radial-gradient(ellipse at 20% 100%, rgb(211 161 210 / 18%), transparent 34%),
-    linear-gradient(110deg, #f8eff8, #f2e3f2);
+  background: rgb(250 243 249 / 50%);
 }
 
 .how-it-works-title {
   margin: 0 0 8px;
   color: var(--theme-color-accent);
   font-family: var(--theme-font-heading);
-  font-size: clamp(2.2rem, 3.2vw, 3rem);
+font-size: 40px !important;
   font-weight: 400;
   line-height: 1.2;
 }
 
+/* "Three simple steps..." */
 .how-it-works-intro {
   max-width: 520px;
   margin: 0 0 16px;
-  color: #6b304d;
+  align-self: stretch;
+  color: #863C60;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-style: normal;
   font-weight: 700;
-  line-height: 1.3;
+  line-height: normal;
 }
 
 .how-it-works-grid {
@@ -844,6 +852,7 @@
   border: 1px solid #cba9b9;
   border-radius: 50%;
   color: #863c60;
+  font-family: "Inter", sans-serif;
   font-size: 1.4rem;
   font-weight: 700;
   line-height: 1;
@@ -857,19 +866,29 @@
   background: rgb(211 161 210 / 30%);
 }
 
+/* Lépés címe */
 .how-it-works-step-card h3 {
   margin: 0 0 2px;
-  color: #6b304d;
-  font-family: var(--theme-font-body);
-  font-size: 1rem;
+  color: #6B304D;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-style: normal;
   font-weight: 700;
-  line-height: 1.3;
+  line-height: normal;
+  text-align: left;
 }
 
+/* Lépés leírása (Body Text) */
 .how-it-works-step-card p {
+  width: 418px;
+  max-width: 100%; /* kisebb kijelzőn ne lógjon ki */
   margin: 0;
-  color: #604d59;
-  line-height: 1.3;
+  color: #6B304D;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
 }
 
 .how-it-works-community {

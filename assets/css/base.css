@@ -16,7 +16,11 @@
 
 }
 
-body {
-  background-color: var(--theme-color-body);
+html {
+  min-height: 100%;
+}
 
+body {
+  background: radial-gradient(ellipse at center, #D3A1D2 0%, #F4E7F4 100%) no-repeat;
+  background-attachment: fixed; /* a viewporthoz igazodik, nem nyúlik el a hosszú oldalon */
 }
