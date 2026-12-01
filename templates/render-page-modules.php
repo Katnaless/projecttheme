@@ -85,6 +85,8 @@ while (have_rows('page_modules')) : the_row();
       get_template_part('template-parts/flex/layout', 'how-it-works'); break;
 
     case 'popular_this_month':
+    case 'popular_this_month_10':
+    case 'all_time_favourites':
       get_template_part('template-parts/flex/layout', 'popular-this-month'); break;
 
     case 'login_screen':

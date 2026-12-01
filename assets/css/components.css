@@ -170,12 +170,16 @@
 /* POPULAR THIS MONTH */
 @import url("https://fonts.googleapis.com/css2?family=Uncial+Antiqua&family=Inter:wght@400;600;700&display=swap");
 
-.popular_this_month {
+.popular_this_month,
+.popular_this_month_10,
+.all_time_favourites {
   background: transparent;
   padding-block: 20px 44px !important;
 }
 
-.popular_this_month .container-lg {
+.popular_this_month .container-lg,
+.popular_this_month_10 .container-lg,
+.all_time_favourites .container-lg {
   max-width: 1321px;
 }
 
@@ -187,7 +191,9 @@
 }
 
 /* Szekciócím */
-.popular_this_month h2.popular-title {
+.popular_this_month h2.popular-title,
+.popular_this_month_10 h2.popular-title,
+.all_time_favourites h2.popular-title {
   align-self: stretch;
   margin: 0 0 24px 0;
   color: #323300 !important;
@@ -207,7 +213,9 @@
 }
 
 /* Cím + szerző blokk */
-.popular_this_month .book-card > div:not(.book-cover-wrapper) {
+.popular_this_month .book-card > div:not(.book-cover-wrapper),
+.popular_this_month_10 .book-card > div:not(.book-cover-wrapper),
+.all_time_favourites .book-card > div:not(.book-cover-wrapper) {
   display: flex;
   height: 56px;
   flex-direction: column;
@@ -216,7 +224,9 @@
 }
 
 /* Könyvcím */
-.popular_this_month .book-title {
+.popular_this_month .book-title,
+.popular_this_month_10 .book-title,
+.all_time_favourites .book-title {
   margin: 0;
   color: #1E1E1E !important;
   text-align: center;
@@ -228,7 +238,9 @@
 }
 
 /* Szerző */
-.popular_this_month .book-author {
+.popular_this_month .book-author,
+.popular_this_month_10 .book-author,
+.all_time_favourites .book-author {
   margin: 0;
   color: #1E1E1E !important;
   text-align: center;
@@ -245,7 +257,9 @@
     grid-template-columns: repeat(3, 1fr);
   }
 
-  .popular_this_month h2.popular-title {
+  .popular_this_month h2.popular-title,
+  .popular_this_month_10 h2.popular-title,
+  .all_time_favourites h2.popular-title {
     font-size: 32px !important;
   }
 }
@@ -256,7 +270,9 @@
     gap: 14px;
   }
 
-  .popular_this_month h2.popular-title {
+  .popular_this_month h2.popular-title,
+  .popular_this_month_10 h2.popular-title,
+  .all_time_favourites h2.popular-title {
     font-size: 28px !important;
   }
 }
