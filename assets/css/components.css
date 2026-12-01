@@ -170,10 +170,14 @@
 /* POPULAR THIS MONTH */
 @import url("https://fonts.googleapis.com/css2?family=Uncial+Antiqua&family=Inter:wght@400;600;700&display=swap");
 
-.popular_this_month,
+.popular_this_month {
+  background: transparent;
+  padding-block: 20px 44px !important;
+}
+
 .popular_this_month_10,
 .all_time_favourites {
-  background: transparent;
+  background: rgba(255, 255, 255, 0.50);
   padding-block: 20px 44px !important;
 }
 
@@ -555,9 +559,7 @@
 
 /* SWAP AND DISCOVER BOOKS */
 .swap_and_discover {
-  background: #fffdf7;
-  border-top: 1px solid #f7ad4e;
-  border-bottom: 1px solid #f7ad4e;
+  background: transparent;
   padding-block: 38px 28px !important;
 }
 
@@ -569,54 +571,84 @@
 }
 
 .swap-discover-header h2 {
-  margin: 0 0 16px;
-  color: var(--theme-color-accent);
-  font-family: var(--theme-font-heading);
-  font-size: clamp(2.5rem, 4.5vw, 4.1rem);
+  max-width: 1154px;
+  width: 100%;
+  margin: 0 auto 16px;
+  color: #323300;
+  text-align: center;
+  font-family: "Uncial Antiqua", var(--theme-font-heading);
+  font-size: clamp(2.4rem, 5vw, 72px);
+  font-style: normal;
   font-weight: 400;
-  line-height: 1.08;
+  line-height: normal;
 }
 
 .swap-discover-header p {
-  margin: 0 0 24px;
-  color: #604d59;
-  font-size: 0.82rem;
-  line-height: 1.35;
+  max-width: 980px;
+  width: 100%;
+  margin: 0 auto 24px;
+  color: #6b304d;
+  text-align: center;
+  font-family: "Inter", var(--theme-font-body);
+  font-size: clamp(1rem, 1.5vw, 20px);
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 30px */
 }
 
 .swap-discover-stats {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 158px));
+  grid-template-columns: repeat(3, minmax(0, 316px));
   justify-content: center;
-  gap: 12px;
+  gap: 20px;
   margin: 0 0 28px;
 }
 
 .swap-discover-stat {
-  min-height: 84px;
   display: flex;
+  width: 100%;
+  max-width: 316px;
+  min-height: 84px;
+  padding: 20px;
   flex-direction: column;
   align-items: flex-start;
   justify-content: center;
-  padding: 14px 18px;
-  border-radius: 12px;
-  background: #fff;
+  gap: 8px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.5);
   box-shadow: 0 7px 18px rgb(50 51 0 / 8%);
+  box-sizing: border-box;
   text-align: left;
 }
 
+/* Ha a HTML-ben a szám van elöl és alatta a címke, a flex sorrendjével igazítható: */
+/* Felső/kiemelt címke vagy szám stílusok */
+.swap-discover-stat-label {
+  color: #6b304d;
+  font-family: "Inter", var(--theme-font-body);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
 .swap-discover-stat strong {
-  color: var(--theme-color-accent);
-  font-family: var(--theme-font-heading);
-  font-size: 1.45rem;
-  line-height: 1;
+  color: #323300;
+  font-family: "Inter", var(--theme-font-body);
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
 }
 
 .swap-discover-stat span {
-  margin-top: 7px;
-  color: #604d59;
-  font-size: 0.68rem;
-  line-height: 1.25;
+  margin-top: 0;
+  color: #6b304d;
+  font-family: "Inter", var(--theme-font-body);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
 }
 
 .swap-discover-filters {
@@ -639,17 +671,26 @@
 .swap-discover-select select {
   width: 100%;
   height: 44px;
-  border: 0;
-  border-radius: 12px;
-  background: #f0ddec;
-  color: #604d59;
-  font-family: var(--theme-font-body);
-  font-size: 0.75rem;
+  border-radius: 100px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  background: var(--Background-lightpink, #e9d0e9);
+  color: var(--Primary-Color, #6b304d);
+  font-family: "Inter", var(--theme-font-body);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 20px; /* 125% */
+  box-sizing: border-box;
   outline: none;
 }
 
 .swap-discover-search input {
   padding: 0 42px 0 38px;
+}
+
+.swap-discover-search input::placeholder {
+  color: var(--Primary-Color, #6b304d);
+  opacity: 0.85;
 }
 
 .swap-discover-search-icon {
@@ -659,7 +700,7 @@
   top: 15px;
   width: 12px;
   height: 12px;
-  border: 1.5px solid #c18aaf;
+  border: 1.5px solid #6b304d;
   border-radius: 50%;
 }
 
@@ -670,24 +711,33 @@
   bottom: -4px;
   width: 7px;
   height: 1.5px;
-  background: #c18aaf;
+  background: #6b304d;
   transform: rotate(45deg);
 }
 
 .swap-discover-select select {
-  padding: 0 36px 0 14px;
+  padding: 0 36px 0 18px;
   appearance: none;
   background-image:
-    linear-gradient(45deg, transparent 50%, #604d59 50%),
-    linear-gradient(135deg, #604d59 50%, transparent 50%);
+    linear-gradient(45deg, transparent 50%, #6b304d 50%),
+    linear-gradient(135deg, #6b304d 50%, transparent 50%);
   background-position:
-    calc(100% - 16px) 19px,
-    calc(100% - 12px) 19px;
+    calc(100% - 18px) 19px,
+    calc(100% - 14px) 19px;
   background-size: 4px 4px, 4px 4px;
   background-repeat: no-repeat;
 }
 
 @media (max-width: 991.98px) {
+  .swap-discover-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .swap-discover-stat {
+    max-width: none;
+  }
+
   .swap-discover-filters {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -708,6 +758,8 @@
 
   .swap-discover-stat {
     min-height: 72px;
+    padding: 16px;
+    border-radius: 20px;
   }
 
   .swap-discover-filters {
