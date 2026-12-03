@@ -48,32 +48,68 @@ $explore_url        = home_url('/explore');
       <input type="search" name="q" placeholder="<?php echo esc_attr($search_placeholder); ?>">
     </label>
 
-    <label class="swap-discover-select">
-      <span class="screen-reader-text"><?php echo esc_html($genres_label); ?></span>
-      <select name="genre">
-        <option value=""><?php echo esc_html($genres_label); ?></option>
-      </select>
-    </label>
+    <!-- Genres -->
+    <div class="swap-discover-select custom-dropdown" data-name="genre">
+      <button type="button" class="custom-dropdown-trigger" aria-expanded="false">
+        <span class="custom-dropdown-label"><?php echo esc_html($genres_label); ?></span>
+        <span class="custom-dropdown-chevron" aria-hidden="true"></span>
+      </button>
+      <ul class="custom-dropdown-menu" role="listbox">
+        <li class="custom-dropdown-option" data-value="fantasy">Fantasy</li>
+        <li class="custom-dropdown-option" data-value="ya">Young Adult</li>
+        <li class="custom-dropdown-option" data-value="romance">Romance</li>
+        <li class="custom-dropdown-option" data-value="politics">Politics</li>
+        <li class="custom-dropdown-option" data-value="psychology">Psychology</li>
+        <li class="custom-dropdown-option" data-value="thriller">Thriller</li>
+        <li class="custom-dropdown-option" data-value="true-crime">True Crime</li>
+      </ul>
+      <input type="hidden" name="genre" value="">
+    </div>
 
-    <label class="swap-discover-select">
-      <span class="screen-reader-text"><?php echo esc_html($length_label); ?></span>
-      <select name="length">
-        <option value=""><?php echo esc_html($length_label); ?></option>
-      </select>
-    </label>
+    <!-- Length -->
+    <div class="swap-discover-select custom-dropdown" data-name="length">
+      <button type="button" class="custom-dropdown-trigger" aria-expanded="false">
+        <span class="custom-dropdown-label"><?php echo esc_html($length_label); ?></span>
+        <span class="custom-dropdown-chevron" aria-hidden="true"></span>
+      </button>
+      <ul class="custom-dropdown-menu" role="listbox">
+        <li class="custom-dropdown-option" data-value="under-300">&lt;300 pages</li>
+        <li class="custom-dropdown-option" data-value="300-499">300-499 pages</li>
+        <li class="custom-dropdown-option" data-value="500-plus">500+ pages</li>
+      </ul>
+      <input type="hidden" name="length" value="">
+    </div>
 
-    <label class="swap-discover-select">
-      <span class="screen-reader-text"><?php echo esc_html($language_label); ?></span>
-      <select name="language">
-        <option value=""><?php echo esc_html($language_label); ?></option>
-      </select>
-    </label>
+    <!-- Language -->
+    <div class="swap-discover-select custom-dropdown" data-name="language">
+      <button type="button" class="custom-dropdown-trigger" aria-expanded="false">
+        <span class="custom-dropdown-label"><?php echo esc_html($language_label); ?></span>
+        <span class="custom-dropdown-chevron" aria-hidden="true"></span>
+      </button>
+      <ul class="custom-dropdown-menu" role="listbox">
+        <li class="custom-dropdown-option" data-value="german">German</li>
+        <li class="custom-dropdown-option" data-value="english">English</li>
+        <li class="custom-dropdown-option" data-value="croatian">Croatian</li>
+        <li class="custom-dropdown-option" data-value="ukrainian">Ukrainian</li>
+        <li class="custom-dropdown-option" data-value="russian">Russian</li>
+        <li class="custom-dropdown-option" data-value="hungarian">Hungarian</li>
+        <li class="custom-dropdown-option" data-value="italian">Italian</li>
+      </ul>
+      <input type="hidden" name="language" value="">
+    </div>
 
-    <label class="swap-discover-select">
-      <span class="screen-reader-text"><?php echo esc_html($duration_label); ?></span>
-      <select name="duration">
-        <option value=""><?php echo esc_html($duration_label); ?></option>
-      </select>
-    </label>
+    <!-- Swap duration -->
+    <div class="swap-discover-select custom-dropdown" data-name="duration">
+      <button type="button" class="custom-dropdown-trigger" aria-expanded="false">
+        <span class="custom-dropdown-label"><?php echo esc_html($duration_label); ?></span>
+        <span class="custom-dropdown-chevron" aria-hidden="true"></span>
+      </button>
+      <ul class="custom-dropdown-menu" role="listbox">
+        <li class="custom-dropdown-option" data-value="long-term">Long term</li>
+        <li class="custom-dropdown-option" data-value="short-term">Short term</li>
+        <li class="custom-dropdown-option" data-value="permanent">Permanent</li>
+      </ul>
+      <input type="hidden" name="duration" value="">
+    </div>
   </form>
 </div>

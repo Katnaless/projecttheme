@@ -112,6 +112,12 @@ while (have_rows('page_modules')) : the_row();
 
     case 'community':
       get_template_part('template-parts/flex/layout', 'community'); break;
+
+    case 'upload_flow':
+      get_template_part('template-parts/flex/layout', 'upload-flow'); break;
+
+    case 'listing_book':
+      get_template_part('template-parts/flex/layout', 'listing-book'); break;
   }
 
   if (function_exists('section_close')) {

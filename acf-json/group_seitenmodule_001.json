@@ -2585,6 +2585,114 @@
                     "acfe_flexible_settings": false,
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
+                },
+                "layout_upload_flow": {
+                    "key": "layout_upload_flow",
+                    "name": "upload_flow",
+                    "label": "Upload flow",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_upload_flow_steps_heading",
+                            "label": "Titel des Schrittsbereichs",
+                            "name": "steps_heading",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "How to list a book",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_upload_flow_steps",
+                            "label": "Schritte",
+                            "name": "steps",
+                            "type": "repeater",
+                            "required": 0,
+                            "layout": "row",
+                            "min": 0,
+                            "max": 3,
+                            "rows_per_page": 20,
+                            "button_label": "Schritt hinzufügen",
+                            "collapsed": "",
+                            "sub_fields": [
+                                {
+                                    "key": "field_upload_flow_step_title",
+                                    "label": "Titel",
+                                    "name": "title",
+                                    "type": "text",
+                                    "required": 0,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "parent_repeater": "field_upload_flow_steps"
+                                },
+                                {
+                                    "key": "field_upload_flow_step_text",
+                                    "label": "Text",
+                                    "name": "text",
+                                    "type": "textarea",
+                                    "required": 0,
+                                    "rows": 3,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "parent_repeater": "field_upload_flow_steps"
+                                }
+                            ]
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_listing_book": {
+                    "key": "layout_listing_book",
+                    "name": "listing_book",
+                    "label": "Listing book",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_listing_book_heading",
+                            "label": "Titel",
+                            "name": "listing_heading",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Create a listing",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_listing_book_publish_text",
+                            "label": "Text des Veröffentlichen-Buttons",
+                            "name": "publish_button_text",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Publish listing",
+                            "maxlength": "",
+                            "placeholder": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
                 }
             },
             "min": "",
@@ -2626,5 +2734,5 @@
             "json"
         ]
     },
-    "modified": 1795991698
+    "modified": 1796328587
 }

@@ -55,4 +55,3 @@ function taleswap_enqueue_fonts() {
         null
     );
 }
-add_action('wp_enqueue_scripts', 'taleswap_enqueue_fonts');

@@ -93,6 +93,209 @@
                     "prepend": "",
                     "append": "",
                     "parent_repeater": "field_6afb2551f3a24"
+                },
+                {
+                    "key": "field_6afb2551f3a28",
+                    "label": "genre",
+                    "name": "book_genre",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_6afb2551f3a24"
+                },
+                {
+                    "key": "field_6afb2551f3a29",
+                    "label": "language",
+                    "name": "book_language",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_6afb2551f3a24"
+                },
+                {
+                    "key": "field_6afb2551f3a2a",
+                    "label": "length",
+                    "name": "book_length",
+                    "aria-label": "",
+                    "type": "number",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "min": "",
+                    "max": "",
+                    "step": 1,
+                    "prepend": "",
+                    "append": "pages",
+                    "parent_repeater": "field_6afb2551f3a24"
+                },
+                {
+                    "key": "field_6afb2551f3a2b",
+                    "label": "condition",
+                    "name": "book_condition",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_6afb2551f3a24"
+                },
+                {
+                    "key": "field_6afb2551f3a2c",
+                    "label": "description",
+                    "name": "book_description",
+                    "aria-label": "",
+                    "type": "textarea",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "rows": 4,
+                    "placeholder": "",
+                    "new_lines": "",
+                    "parent_repeater": "field_6afb2551f3a24"
+                },
+                {
+                    "key": "field_6afb2551f3a2d",
+                    "label": "swap duration",
+                    "name": "book_swap_duration",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "long-term": "Long term",
+                        "short-term": "Short term",
+                        "permanent": "Permanent"
+                    },
+                    "default_value": "short-term",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "parent_repeater": "field_6afb2551f3a24"
+                },
+                {
+                    "key": "field_6afb2551f3a2e",
+                    "label": "swap type",
+                    "name": "book_swap_type",
+                    "aria-label": "",
+                    "type": "select",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "choices": {
+                        "in-person": "In person",
+                        "shipping": "Shipping"
+                    },
+                    "default_value": "in-person",
+                    "return_format": "value",
+                    "multiple": 0,
+                    "allow_null": 0,
+                    "ui": 0,
+                    "ajax": 0,
+                    "placeholder": "",
+                    "parent_repeater": "field_6afb2551f3a24"
+                },
+                {
+                    "key": "field_6afb2551f3a2f",
+                    "label": "shipping",
+                    "name": "book_shipping",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_6afb2551f3a24"
+                },
+                {
+                    "key": "field_6afb2551f3a30",
+                    "label": "wishlist match",
+                    "name": "book_wishlist_match",
+                    "aria-label": "",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "maxlength": "",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_6afb2551f3a24"
                 }
             ]
         }
@@ -118,5 +321,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1794845032
+    "modified": 1796328587
 }
