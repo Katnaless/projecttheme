@@ -173,7 +173,9 @@ $request_token = wp_generate_uuid4();
       <label class="listing-book-cover-field">
         <span class="listing-book-field-label"><?php esc_html_e('Cover photo', 'projecttheme'); ?></span>
         <span class="listing-book-cover-drop">
-          <span class="listing-book-camera" aria-hidden="true"></span>
+          <svg class="listing-book-camera" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M18.6628 5.33447C19.1439 5.33447 19.616 5.46458 20.0292 5.71102C20.4424 5.95746 20.7811 6.31105 21.0097 6.73433L21.6577 7.93421C21.8862 8.35749 22.225 8.71109 22.6382 8.95753C23.0513 9.20397 23.5235 9.33408 24.0046 9.33407H26.6674C27.3747 9.33407 28.0531 9.615 28.5532 10.115C29.0534 10.6151 29.3343 11.2933 29.3343 12.0005V23.9993C29.3343 24.7064 29.0534 25.3847 28.5532 25.8847C28.0531 26.3847 27.3747 26.6657 26.6674 26.6657H5.33241C4.62511 26.6657 3.94678 26.3847 3.44664 25.8847C2.9465 25.3847 2.66553 24.7064 2.66553 23.9993V12.0005C2.66553 11.2933 2.9465 10.6151 3.44664 10.115C3.94678 9.615 4.62511 9.33407 5.33241 9.33407H7.99529C8.47589 9.3341 8.94756 9.20428 9.36044 8.95833C9.77331 8.71239 10.112 8.35946 10.3408 7.93688L10.9929 6.73167C11.2216 6.30908 11.5604 5.95616 11.9732 5.71021C12.3861 5.46427 12.8578 5.33445 13.3384 5.33447H18.6628ZM20.0002 17.3333C20.0002 19.5422 18.2092 21.3329 15.9999 21.3329C13.7906 21.3329 11.9996 19.5422 11.9996 17.3333C11.9996 15.1244 13.7906 13.3337 15.9999 13.3337C18.2092 13.3337 20.0002 15.1244 20.0002 17.3333Z" stroke-width="2" stroke-linecap="round" stroke="#6B304D"/>
+          </svg>
           <strong><?php esc_html_e('Upload cover photo', 'projecttheme'); ?></strong>
           <small><?php esc_html_e('JPG or PNG, 2:3 ratio', 'projecttheme'); ?></small>
         </span>
@@ -190,14 +192,43 @@ $request_token = wp_generate_uuid4();
           <span><?php esc_html_e('Author', 'projecttheme'); ?></span>
           <input type="text" name="listing_author" value="<?php echo esc_attr($listing_values['author']); ?>" placeholder="<?php esc_attr_e('V.E. Schwab', 'projecttheme'); ?>" required>
         </label>
-        <label class="listing-book-field">
-          <span><?php esc_html_e('Genre', 'projecttheme'); ?></span>
-          <input type="text" name="listing_genre" value="<?php echo esc_attr($listing_values['genre']); ?>" placeholder="<?php esc_attr_e('Fantasy', 'projecttheme'); ?>" required>
-        </label>
-        <label class="listing-book-field">
-          <span><?php esc_html_e('Language', 'projecttheme'); ?></span>
-          <input type="text" name="listing_language" value="<?php echo esc_attr($listing_values['language']); ?>" placeholder="<?php esc_attr_e('English', 'projecttheme'); ?>" required>
-        </label>
+
+        <div class="listing-book-field custom-dropdown" data-name="listing_genre">
+          <span class="listing-book-field-label"><?php esc_html_e('Genre', 'projecttheme'); ?></span>
+          <button type="button" class="custom-dropdown-trigger" aria-expanded="false">
+            <span class="custom-dropdown-label"><?php echo esc_html($listing_values['genre'] ?: __('Fantasy', 'projecttheme')); ?></span>
+            <span class="custom-dropdown-chevron" aria-hidden="true"></span>
+          </button>
+          <ul class="custom-dropdown-menu" role="listbox">
+            <li class="custom-dropdown-option" data-value="Fantasy">Fantasy</li>
+            <li class="custom-dropdown-option" data-value="Young Adult">Young Adult</li>
+            <li class="custom-dropdown-option" data-value="Romance">Romance</li>
+            <li class="custom-dropdown-option" data-value="Politics">Politics</li>
+            <li class="custom-dropdown-option" data-value="Psychology">Psychology</li>
+            <li class="custom-dropdown-option" data-value="Thriller">Thriller</li>
+            <li class="custom-dropdown-option" data-value="True Crime">True Crime</li>
+          </ul>
+          <input type="hidden" name="listing_genre" value="<?php echo esc_attr($listing_values['genre'] ?: 'Fantasy'); ?>">
+        </div>
+
+        <div class="listing-book-field custom-dropdown" data-name="listing_language">
+          <span class="listing-book-field-label"><?php esc_html_e('Language', 'projecttheme'); ?></span>
+          <button type="button" class="custom-dropdown-trigger" aria-expanded="false">
+            <span class="custom-dropdown-label"><?php echo esc_html($listing_values['language'] ?: __('English', 'projecttheme')); ?></span>
+            <span class="custom-dropdown-chevron" aria-hidden="true"></span>
+          </button>
+          <ul class="custom-dropdown-menu" role="listbox">
+            <li class="custom-dropdown-option" data-value="German">German</li>
+            <li class="custom-dropdown-option" data-value="English">English</li>
+            <li class="custom-dropdown-option" data-value="Croatian">Croatian</li>
+            <li class="custom-dropdown-option" data-value="Ukrainian">Ukrainian</li>
+            <li class="custom-dropdown-option" data-value="Russian">Russian</li>
+            <li class="custom-dropdown-option" data-value="Hungarian">Hungarian</li>
+            <li class="custom-dropdown-option" data-value="Italian">Italian</li>
+          </ul>
+          <input type="hidden" name="listing_language" value="<?php echo esc_attr($listing_values['language'] ?: 'English'); ?>">
+        </div>
+
         <label class="listing-book-field">
           <span><?php esc_html_e('Length', 'projecttheme'); ?></span>
           <input type="number" name="listing_length" value="<?php echo esc_attr($listing_values['length']); ?>" min="1" placeholder="384" required>
@@ -218,14 +249,29 @@ $request_token = wp_generate_uuid4();
     <aside class="listing-book-sidebar">
       <section class="listing-book-terms">
         <h3><?php esc_html_e('Swap terms', 'projecttheme'); ?></h3>
-        <label class="listing-book-field">
-          <span><?php esc_html_e('Swap duration', 'projecttheme'); ?></span>
-          <select name="listing_swap_duration">
-            <option value="long-term" <?php selected($listing_values['swap_duration'], 'long-term'); ?>><?php esc_html_e('Long term', 'projecttheme'); ?></option>
-            <option value="short-term" <?php selected($listing_values['swap_duration'], 'short-term'); ?>><?php esc_html_e('Short term', 'projecttheme'); ?></option>
-            <option value="permanent" <?php selected($listing_values['swap_duration'], 'permanent'); ?>><?php esc_html_e('Permanent', 'projecttheme'); ?></option>
-          </select>
-        </label>
+
+        <div class="listing-book-field custom-dropdown" data-name="listing_swap_duration">
+          <span class="listing-book-field-label"><?php esc_html_e('Swap duration', 'projecttheme'); ?></span>
+          <button type="button" class="custom-dropdown-trigger" aria-expanded="false">
+            <span class="custom-dropdown-label">
+              <?php
+              $duration_labels = [
+                'long-term' => __('Long term', 'projecttheme'),
+                'short-term' => __('Short term', 'projecttheme'),
+                'permanent' => __('Permanent', 'projecttheme'),
+              ];
+              echo esc_html($duration_labels[$listing_values['swap_duration']] ?? __('Short term', 'projecttheme'));
+              ?>
+            </span>
+            <span class="custom-dropdown-chevron" aria-hidden="true"></span>
+          </button>
+          <ul class="custom-dropdown-menu" role="listbox">
+            <li class="custom-dropdown-option" data-value="long-term"><?php esc_html_e('Long term', 'projecttheme'); ?></li>
+            <li class="custom-dropdown-option" data-value="short-term"><?php esc_html_e('Short term', 'projecttheme'); ?></li>
+            <li class="custom-dropdown-option" data-value="permanent"><?php esc_html_e('Permanent', 'projecttheme'); ?></li>
+          </ul>
+          <input type="hidden" name="listing_swap_duration" value="<?php echo esc_attr($listing_values['swap_duration']); ?>">
+        </div>
 
         <fieldset class="listing-book-swap-types">
           <legend><?php esc_html_e('Swap type', 'projecttheme'); ?></legend>
