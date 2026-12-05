@@ -29,7 +29,7 @@
     </nav>
 
     <div class="header-profile-icon">
-      <a href="<?php echo home_url('/login'); ?>" aria-label="Profile">
+      <a href="<?php echo esc_url(is_user_logged_in() ? projecttheme_profile_url() : home_url('/login')); ?>" aria-label="Profile">
         <img src="<?php echo get_template_directory_uri(); ?>/assets/images/profile.svg" alt="Profile">
       </a>
     </div>

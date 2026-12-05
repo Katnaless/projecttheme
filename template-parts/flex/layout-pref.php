@@ -93,7 +93,7 @@ if (empty($preference_ranges)) {
         <ul class="pref-tags" aria-label="<?php esc_attr_e('Preferred languages', 'projecttheme'); ?>">
           <?php foreach ($preferred_languages as $language): ?>
             <?php if (!empty($language['label'])): ?>
-              <li><?php echo esc_html($language['label']); ?></li>
+              <li class="pref-tag--language" data-type="language"><?php echo esc_html($language['label']); ?></li>
             <?php endif; ?>
           <?php endforeach; ?>
         </ul>
@@ -103,14 +103,15 @@ if (empty($preference_ranges)) {
         <div class="pref-ranges">
           <?php foreach ($preference_ranges as $range): ?>
             <?php
-            $direction = isset($range['direction']) && $range['direction'] === 'left' ? '<' : '>';
+            $dir = (isset($range['direction']) && $range['direction'] === 'left') ? 'left' : 'right';
+            $symbol = $dir === 'left' ? '<' : '>';
             $left_label = $range['left_label'] ?? '';
             $right_label = $range['right_label'] ?? '';
             ?>
             <?php if ($left_label || $right_label): ?>
               <div class="pref-range">
                 <span><?php echo esc_html($left_label); ?></span>
-                <span class="pref-range-indicator" aria-hidden="true"><?php echo esc_html($direction); ?></span>
+                <span class="pref-range-indicator" data-direction="<?php echo esc_attr($dir); ?>" aria-hidden="true"><?php echo esc_html($symbol); ?></span>
                 <span><?php echo esc_html($right_label); ?></span>
               </div>
             <?php endif; ?>
