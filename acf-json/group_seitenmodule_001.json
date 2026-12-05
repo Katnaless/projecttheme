@@ -2693,6 +2693,379 @@
                     "acfe_flexible_settings": false,
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
+                },
+                "layout_profile_banner": {
+                    "key": "layout_profile_banner",
+                    "name": "profile_banner",
+                    "label": "Profile banner",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_profile_banner_background",
+                            "label": "Hintergrundbild",
+                            "name": "background_image",
+                            "type": "image",
+                            "required": 0,
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "min_width": 0,
+                            "min_height": 0,
+                            "min_size": 0,
+                            "max_width": 0,
+                            "max_height": 0,
+                            "max_size": 0,
+                            "mime_types": ""
+                        },
+                        {
+                            "key": "field_profile_banner_photo",
+                            "label": "Profilbild",
+                            "name": "profile_photo",
+                            "type": "image",
+                            "required": 0,
+                            "return_format": "id",
+                            "preview_size": "medium",
+                            "library": "all",
+                            "min_width": 0,
+                            "min_height": 0,
+                            "min_size": 0,
+                            "max_width": 0,
+                            "max_height": 0,
+                            "max_size": 0,
+                            "mime_types": ""
+                        },
+                        {
+                            "key": "field_profile_banner_name",
+                            "label": "Name",
+                            "name": "profile_name",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_profile_banner_rating",
+                            "label": "Bewertung",
+                            "name": "profile_rating",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_profile_banner_bio",
+                            "label": "Biografie",
+                            "name": "profile_bio",
+                            "type": "textarea",
+                            "required": 0,
+                            "rows": 4,
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_profile_banner_books_swapped",
+                            "label": "Getauschte Bücher",
+                            "name": "books_swapped",
+                            "type": "number",
+                            "required": 0,
+                            "default_value": "",
+                            "min": 0,
+                            "max": "",
+                            "step": 1,
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_profile_banner_member_since",
+                            "label": "Mitglied seit",
+                            "name": "member_since",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "",
+                            "maxlength": "",
+                            "placeholder": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_pref": {
+                    "key": "layout_pref",
+                    "name": "pref",
+                    "label": "Pref",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_pref_looking_for_title",
+                            "label": "Titel der Buchauswahl",
+                            "name": "looking_for_title",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Looking for",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_pref_looking_for_books",
+                            "label": "Gesuchte Bücher",
+                            "name": "looking_for_books",
+                            "type": "repeater",
+                            "required": 0,
+                            "layout": "row",
+                            "min": 0,
+                            "max": 6,
+                            "rows_per_page": 20,
+                            "button_label": "Buch hinzufügen",
+                            "collapsed": "",
+                            "sub_fields": [
+                                {
+                                    "key": "field_pref_book_cover",
+                                    "label": "Cover",
+                                    "name": "book_cover",
+                                    "type": "image",
+                                    "required": 0,
+                                    "return_format": "id",
+                                    "preview_size": "medium",
+                                    "library": "all",
+                                    "min_width": 0,
+                                    "min_height": 0,
+                                    "min_size": 0,
+                                    "max_width": 0,
+                                    "max_height": 0,
+                                    "max_size": 0,
+                                    "mime_types": "",
+                                    "parent_repeater": "field_pref_looking_for_books"
+                                },
+                                {
+                                    "key": "field_pref_book_title",
+                                    "label": "Buchtitel (Alternativtext)",
+                                    "name": "book_title",
+                                    "type": "text",
+                                    "required": 0,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "parent_repeater": "field_pref_looking_for_books"
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_pref_books_read_title",
+                            "label": "Titel der Lesestatistik",
+                            "name": "books_read_title",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Books Read",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_pref_books_read_all_time",
+                            "label": "Gelesene Bücher insgesamt",
+                            "name": "books_read_all_time",
+                            "type": "number",
+                            "required": 0,
+                            "default_value": 82,
+                            "min": 0,
+                            "max": "",
+                            "step": 1,
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_pref_books_read_this_year",
+                            "label": "Gelesene Bücher dieses Jahr",
+                            "name": "books_read_this_year",
+                            "type": "number",
+                            "required": 0,
+                            "default_value": 14,
+                            "min": 0,
+                            "max": "",
+                            "step": 1,
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_pref_preferences_title",
+                            "label": "Titel der Präferenzen",
+                            "name": "preferences_title",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Preferences",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_pref_preferred_genres",
+                            "label": "Bevorzugte Genres",
+                            "name": "preferred_genres",
+                            "type": "repeater",
+                            "required": 0,
+                            "layout": "row",
+                            "min": 0,
+                            "max": 3,
+                            "rows_per_page": 20,
+                            "button_label": "Genre hinzufügen",
+                            "collapsed": "",
+                            "sub_fields": [
+                                {
+                                    "key": "field_pref_genre_label",
+                                    "label": "Genre",
+                                    "name": "label",
+                                    "type": "text",
+                                    "required": 0,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "parent_repeater": "field_pref_preferred_genres"
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_pref_preferred_languages",
+                            "label": "Bevorzugte Sprachen",
+                            "name": "preferred_languages",
+                            "type": "repeater",
+                            "required": 0,
+                            "layout": "row",
+                            "min": 0,
+                            "max": 3,
+                            "rows_per_page": 20,
+                            "button_label": "Sprache hinzufügen",
+                            "collapsed": "",
+                            "sub_fields": [
+                                {
+                                    "key": "field_pref_language_label",
+                                    "label": "Sprache",
+                                    "name": "label",
+                                    "type": "text",
+                                    "required": 0,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "parent_repeater": "field_pref_preferred_languages"
+                                }
+                            ]
+                        },
+                        {
+                            "key": "field_pref_preference_ranges",
+                            "label": "Präferenzvergleiche",
+                            "name": "preference_ranges",
+                            "type": "repeater",
+                            "required": 0,
+                            "layout": "row",
+                            "min": 0,
+                            "max": 3,
+                            "rows_per_page": 20,
+                            "button_label": "Vergleich hinzufügen",
+                            "collapsed": "",
+                            "sub_fields": [
+                                {
+                                    "key": "field_pref_range_left",
+                                    "label": "Linke Option",
+                                    "name": "left_label",
+                                    "type": "text",
+                                    "required": 0,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "parent_repeater": "field_pref_preference_ranges"
+                                },
+                                {
+                                    "key": "field_pref_range_direction",
+                                    "label": "Pfeilrichtung",
+                                    "name": "direction",
+                                    "type": "select",
+                                    "required": 0,
+                                    "choices": {
+                                        "left": "<",
+                                        "right": ">"
+                                    },
+                                    "default_value": "right",
+                                    "return_format": "value",
+                                    "multiple": 0,
+                                    "allow_null": 0,
+                                    "ui": 0,
+                                    "ajax": 0,
+                                    "placeholder": "",
+                                    "parent_repeater": "field_pref_preference_ranges"
+                                },
+                                {
+                                    "key": "field_pref_range_right",
+                                    "label": "Rechte Option",
+                                    "name": "right_label",
+                                    "type": "text",
+                                    "required": 0,
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "placeholder": "",
+                                    "parent_repeater": "field_pref_preference_ranges"
+                                }
+                            ]
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
+                "layout_books_listed": {
+                    "key": "layout_books_listed",
+                    "name": "books_listed",
+                    "label": "Books Listed",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_books_listed_title",
+                            "label": "Titel",
+                            "name": "title",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "Books Listed",
+                            "maxlength": "",
+                            "placeholder": ""
+                        },
+                        {
+                            "key": "field_books_listed_empty_message",
+                            "label": "Nachricht bei leerer Bücherliste",
+                            "name": "empty_message",
+                            "type": "text",
+                            "required": 0,
+                            "default_value": "You have not listed any books yet.",
+                            "maxlength": "",
+                            "placeholder": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
                 }
             },
             "min": "",
@@ -2734,5 +3107,5 @@
             "json"
         ]
     },
-    "modified": 1796328587
+    "modified": 1796506613
 }

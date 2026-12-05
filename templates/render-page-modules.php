@@ -118,6 +118,15 @@ while (have_rows('page_modules')) : the_row();
 
     case 'listing_book':
       get_template_part('template-parts/flex/layout', 'listing-book'); break;
+
+    case 'profile_banner':
+      get_template_part('template-parts/flex/layout', 'profile-banner'); break;
+
+    case 'pref':
+      get_template_part('template-parts/flex/layout', 'pref'); break;
+
+    case 'books_listed':
+      get_template_part('template-parts/flex/layout', 'books-listed'); break;
   }
 
   if (function_exists('section_close')) {

@@ -95,6 +95,28 @@
                     "parent_repeater": "field_6afb2551f3a24"
                 },
                 {
+                    "key": "field_6afb2551f3a31",
+                    "label": "Uploader user ID",
+                    "name": "book_owner",
+                    "aria-label": "",
+                    "type": "number",
+                    "instructions": "Automatically set when a logged-in user publishes a book.",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "",
+                    "min": 0,
+                    "max": "",
+                    "step": 1,
+                    "prepend": "",
+                    "append": "",
+                    "parent_repeater": "field_6afb2551f3a24"
+                },
+                {
                     "key": "field_6afb2551f3a28",
                     "label": "genre",
                     "name": "book_genre",
@@ -321,5 +343,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1796328587
+    "modified": 1796506613
 }

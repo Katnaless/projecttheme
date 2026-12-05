@@ -122,6 +122,7 @@ if (
           'book_cover' => $cover_id,
           'book_title' => $listing_values['title'],
           'book_author' => $listing_values['author'],
+          'book_owner' => get_current_user_id(),
           'book_genre' => $listing_values['genre'],
           'book_language' => $listing_values['language'],
           'book_length' => (int) $listing_values['length'],
