@@ -16,6 +16,8 @@
             <li><a href="<?php echo home_url('/about-us'); ?>">About us</a></li>
             <li><a href="<?php echo home_url('/register'); ?>">Register</a></li>
             <li><a href="<?php echo home_url('/login'); ?>">Login</a></li>
+            <li><a href="<?php echo home_url('/impressum'); ?>">Impressum</a></li>
+            <li><a href="<?php echo home_url('/privacy-policy'); ?>">Privacy Policy</a></li>
           </ul>
         </nav>
       </div>
